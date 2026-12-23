@@ -17,6 +17,7 @@ Currently implemented: 2S LiFePo4 -> 6.4V 1500mAh
 *Parameters*:
 * Voltage: higher means more potential loundess of drivers. Compare to driver's impedance and power ratings.
 * Capacity: compare to cumulative consumption of all components to estimate battery life.
+* Max discharge current: Limits peak and avg current that the driver can use. A big capacitor can allow the driver short bursts that the battery can't support.
 
 > [!Note]
 > Typical voice or musical audio content is made of complex transients with quieter passages between short and loud peaks. Rule of thumbs: AVG power consumption of a driver = ~1/8 of max sine power consumption. Example: a 20W Pmax driver requires ~2.5W at max loudness.
